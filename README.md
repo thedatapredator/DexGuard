@@ -109,8 +109,3 @@ DexGuard processes information locally and does not transmit user input to exter
 ## Disclaimer
 
 DexGuard is provided "AS IS," without warranties. I assume no liability for damages, losses, misuse, or legal consequences arising from the use or distribution of this project, to the extent permitted by law.
-
----
-
-**DexGuard**  
-*Guardian Tools for the Digital World*
