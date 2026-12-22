@@ -31,7 +31,7 @@ def menu():
     print("""
 [1] Password Audit
 [2] Email Header Analyzer
-[3] URL Deobfuscator / Expander
+[3] URL Deobfuscator
 [4] Network Interface Checker
 [5] Secure Passphrase Generator
 
