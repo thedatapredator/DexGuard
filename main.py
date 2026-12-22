@@ -6,12 +6,10 @@ from modules.url_deobfuscator import url_deobfuscator
 from modules.network_checker import network_checker
 from modules.passphrase_generator import generate_passphrase
 
-VERSION = "1.0.0"
-
 def clear():
     os.system("cls" if os.name == "nt" else "clear")
 
-def banner():
+def display_banner():
 
     print(r"""
 ██████╗ ███████╗██╗  ██╗ ██████╗ ██╗   ██╗ █████╗ ██████╗ ██████╗
@@ -22,9 +20,9 @@ def banner():
 ╚═════╝ ╚══════╝╚═╝  ╚═╝ ╚═════╝  ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═════╝
 """)
 
-print("             Guardian Tools for the Digital World")
-print(f"                       v{VERSION}")
-print("=" * 70)
+    print("            Guardian Tools for the Digital World")
+    print(f"    Developed by Dexer データプレデター | @thedatapredator")
+    print("=" * 70)
 
 def menu():
 
@@ -46,7 +44,7 @@ def main():
     while True:
 
         clear()
-        banner()
+        display_banner()
         menu()
 
         choice = input("DexGuard > ").strip()
