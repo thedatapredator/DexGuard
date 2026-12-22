@@ -194,7 +194,7 @@ The header is analyzed locally.
 
             cleaned = " ".join(header.split())
 
-            print(f"\nHop
+            print(f"\nHop {hop_number}")
             print(cleaned)
 
     else:
